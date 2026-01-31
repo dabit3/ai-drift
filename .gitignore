@@ -1,0 +1,4 @@
+node_modules/
+.ai-drift/
+*.log
+.DS_Store
