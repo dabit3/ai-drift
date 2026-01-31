@@ -1,0 +1,32 @@
+{
+  "name": "ai-drift",
+  "version": "1.0.0",
+  "description": "Detect code quality degradation during AI-assisted development sessions",
+  "main": "src/index.js",
+  "bin": {
+    "ai-drift": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "ai",
+    "code-quality",
+    "linting",
+    "llm",
+    "developer-tools",
+    "technical-debt"
+  ],
+  "author": "dabit3",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "glob": "^10.3.10",
+    "ora": "^8.0.1"
+  }
+}
